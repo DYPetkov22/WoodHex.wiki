@@ -1,0 +1,2 @@
+## 📋 Block scheme
+<img src="https://media.discordapp.net/attachments/1092417026867343482/1183877014298566748/map_of_the_project.png?ex=6589ee63&is=65777963&hm=650b570f84ed6eaefdf22e0b4a46e0a4a068f26c878ac70c9e24fbd7d4085fb1&=&format=webp&quality=lossless&width=1257&height=662" width="600px"> 
