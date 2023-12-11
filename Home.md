@@ -1,1 +1,1 @@
-Welcome to the WoodHex wiki!
+![Logo](https://cdn.discordapp.com/attachments/1092417026867343482/1183886411309514822/readme-white.png?ex=6589f724&is=65778224&hm=d6416a43a02817c2a275b82d74840ec1e21f5e5496ea492ef5aa0417e14b3cec&)
