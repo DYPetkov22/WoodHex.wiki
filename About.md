@@ -1,0 +1,1 @@
+<p>A tree planting website fosters global reforestation by providing educational resources, interactive tools, and community engagement for individuals and organizations to plant and track trees.</p>
